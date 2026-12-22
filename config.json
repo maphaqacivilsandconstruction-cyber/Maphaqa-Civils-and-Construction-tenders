@@ -1,0 +1,48 @@
+{
+  "company": "Maphaqa Civils and Construction (Pty) Ltd",
+  "cidb_grades": [
+    "1CE",
+    "CE1",
+    "1GB",
+    "GB1"
+  ],
+  "provinces": [
+    "Eastern Cape",
+    "Northern Cape",
+    "Free State"
+  ],
+  "priority_buyers": [
+    "SANRAL",
+    "South African National Roads Agency",
+    "Transnet",
+    "Eskom",
+    "Inxuba Yethemba",
+    "Chris Hani"
+  ],
+  "keywords": [
+    "road maintenance",
+    "pothole patching",
+    "pothole",
+    "stormwater",
+    "bridge works",
+    "bridge",
+    "building maintenance",
+    "civil works",
+    "culvert",
+    "drainage",
+    "kerbing",
+    "paving",
+    "resurfacing",
+    "road rehabilitation",
+    "grading",
+    "blading",
+    "fencing",
+    "renovation",
+    "roofing",
+    "plastering",
+    "painting"
+  ],
+  "lookback_days": 30,
+  "page_size": 500,
+  "max_pages": 15
+}

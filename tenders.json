@@ -1,0 +1,28 @@
+{
+  "company": "Maphaqa Civils and Construction (Pty) Ltd",
+  "generated_at": "2026-12-22T00:00:00Z",
+  "window_from": "",
+  "window_to": "",
+  "scanned_releases": 0,
+  "count": 0,
+  "cidb_targets": [
+    "1CE",
+    "CE1",
+    "1GB",
+    "GB1"
+  ],
+  "provinces": [
+    "Eastern Cape",
+    "Northern Cape",
+    "Free State"
+  ],
+  "priority_buyers": [
+    "SANRAL",
+    "South African National Roads Agency",
+    "Transnet",
+    "Eskom",
+    "Inxuba Yethemba",
+    "Chris Hani"
+  ],
+  "tenders": []
+}
